@@ -1,15 +1,15 @@
-Manager of Customer Success at Dynatrace, leading post-sales across LATAM and North America.
+I'm a Manager of Customer Success at Dynatrace, where I lead post-sales across LATAM and North America.
 
-Systems, tools, and experiments from real customer and operational work.
+I share systems, tools, and experiments from customer work and day-to-day operations.
 
 ## Focus
 
-Customer Success and post-sales systems  
-Internal tools and workflows  
-SaaS reliability, SLAs, and vendor risk  
-Support, GTM, and operations automation  
+- Customer Success and post-sales systems
+- Internal tools and workflows
+- SaaS reliability, SLAs, and vendor risk
+- Automation for support, GTM, and operations
 
 ## Contact
 
-danquintero.com  
-linkedin.com/in/dan-quintero
+[danquintero.com](https://danquintero.com)  
+[linkedin.com/in/dan-quintero](https://www.linkedin.com/in/dan-quintero)
