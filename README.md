@@ -1,4 +1,4 @@
-I'm a Manager of Customer Success at Dynatrace, where I lead post-sales across LATAM and North America.
+Manager of Customer Success at Dynatrace, leading post-sales across LATAM and North America.
 
 I share systems, tools, and experiments from customer work and day-to-day operations.
 
